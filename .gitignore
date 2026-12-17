@@ -2,5 +2,8 @@
 .vscode/
 __pycache__/
 .mypy_cache/
-*.pyc
+.pytest_cache/
+data/output/
+output/
+*.py[cod]
 .env
