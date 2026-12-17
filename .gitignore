@@ -2,7 +2,5 @@
 .vscode/
 __pycache__/
 .mypy_cache/
-data/
-llm_sdk/
 *.pyc
 .env
